@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.10.2605.37"
+  version: "1.10.2611"
 
 package:
   name: directx-shader-compiler
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/microsoft/DirectXShaderCompiler/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c34c5b5100a4dafc1bd8885bfdd842dc93d90c22dc41343f8cd03e9c97afbf23
+  sha256: 52fa48dad10bed4e995ff78d1336a6497501b5e8c219bf91e968207d65dbee99
   patches:
     - use-system-spirv-tools.patch
     - install-windows-import-library.patch
